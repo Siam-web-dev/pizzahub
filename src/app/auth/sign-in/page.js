@@ -97,8 +97,8 @@ function SignInFormContent() {
               {...register("email", {
                 required: "Email is required.",
               })}
-              className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 outline-none focus:border-[#d93829] focus:bg-white dark:border-stone-700 dark:bg-stone-900 dark:text-white"
-            />
+              className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 outline-none focus:border-[#d93829] focus:bg-white dark:border-stone-700 dark:bg-stone-900 dark:text-white dark:focus:bg-stone-800 dark:focus:text-white"
+            />              
           </div>
           {errors.email && (
             <p className="mt-1 text-xs text-red-600">{errors.email.message}</p>
@@ -117,7 +117,7 @@ function SignInFormContent() {
               {...register("password", {
                 required: "Password is required.",
               })}
-              className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-10 text-sm text-stone-900 outline-none focus:border-[#d93829] focus:bg-white dark:border-stone-700 dark:bg-stone-900 dark:text-white"
+              className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-10 text-sm text-stone-900 outline-none focus:border-[#d93829] dark:focus:bg-stone-800 dark:focus:text-white dark:bg-stone-900 dark:text-white"
             />
             <button
               type="button"

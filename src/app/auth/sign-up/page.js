@@ -156,7 +156,7 @@ export default function SignUpPage() {
                     required: "Full name is required.",
                     minLength: { value: 2, message: "Enter at least 2 characters." },
                   })}
-                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 outline-none focus:border-[#d93829] focus:bg-white dark:border-stone-700 dark:bg-stone-900 dark:text-white"
+                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 outline-none focus:border-[#d93829] dark:focus:bg-stone-800 dark:focus:text-white dark:bg-stone-900 dark:text-white"
                 />
               </div>
               {errors.name && (
@@ -201,7 +201,7 @@ export default function SignUpPage() {
                   type="email"
                   placeholder="you@example.com"
                   {...register("email", { required: "Email is required." })}
-                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 outline-none focus:border-[#d93829] focus:bg-white dark:border-stone-700 dark:bg-stone-900 dark:text-white"
+                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-4 text-sm text-stone-900 outline-none focus:border-[#d93829] dark:focus:bg-stone-800 dark:focus:text-white dark:bg-stone-900 dark:text-white"
                 />
               </div>
               {errors.email && (
@@ -233,7 +233,7 @@ export default function SignUpPage() {
                         "Password must include at least one lowercase letter.",
                     },
                   })}
-                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-10 text-sm text-stone-900 outline-none focus:border-[#d93829] focus:bg-white dark:border-stone-700 dark:bg-stone-900 dark:text-white"
+                  className="w-full rounded-xl border border-stone-300 bg-stone-50 py-2.5 pl-10 pr-10 text-sm text-stone-900 outline-none focus:border-[#d93829] dark:focus:bg-stone-800 dark:focus:text-white dark:bg-stone-900 dark:text-white"
                 />
                 <button
                   type="button"
