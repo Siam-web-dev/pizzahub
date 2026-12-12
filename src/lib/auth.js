@@ -14,7 +14,9 @@ if (process.env.NODE_ENV !== "production") {
 }
 
 const db = client.db(dbName);
-const authUrl = (process.env.BETTER_AUTH_URL || "http://localhost:3000").trim();
+const authUrl = (process.env.BETTER_AUTH_URL || "http://localhost:3000")
+  .trim()
+  .replace(/\/+$/, "");
 
 export const auth = betterAuth({
   baseURL: authUrl,
@@ -105,6 +107,8 @@ export const auth = betterAuth({
   ],
   trustedOrigins: [
     authUrl,
-    process.env.NEXT_PUBLIC_BETTER_AUTH_URL?.trim(),
+    process.env.NEXT_PUBLIC_BETTER_AUTH_URL?.trim().replace(/\/+$/, ""),
+    process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : null,
+    "http://localhost:3000",
   ].filter(Boolean),
 });

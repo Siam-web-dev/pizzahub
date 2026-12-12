@@ -2,7 +2,9 @@ import { authClient } from "./auth-client";
 
 const API_BASE_URL = (
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000"
-).replace(/\/$/, "");
+)
+  .trim()
+  .replace(/\/+$/, "");
 
 let cachedToken = null;
 let cachedTokenAt = 0;
